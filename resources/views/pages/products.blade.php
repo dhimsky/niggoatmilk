@@ -67,7 +67,7 @@
                                     <div class="dn-project-thumb overflow-hidden">
                                         @if($product->icon)
                                             <img
-                                                src="{{ asset('storage/'.$product->icon) }}"
+                                                src="{{ asset('public/storage/'.$product->icon) }}"
                                                 class="w-100"
                                                 alt="{{ $product->title }}">
                                         @else
