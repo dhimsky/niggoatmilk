@@ -38,7 +38,7 @@ class Product extends Model
     public function iconUrl(): string
     {
         return $this->icon
-            ? asset('storage/'.$this->icon)
+            ? asset('public/storage/'.$this->icon)
             : asset('assets/images/blog/blog-1.jpg');
     }
 }

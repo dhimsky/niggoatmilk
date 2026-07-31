@@ -65,7 +65,7 @@ class Post extends Model
     public function coverImageUrl(): string
     {
         return $this->cover_image
-            ? asset('storage/'.$this->cover_image)
+            ? asset('public/storage/'.$this->cover_image)
             : asset('assets/images/blog/blog-1.jpg');
     }
 }
