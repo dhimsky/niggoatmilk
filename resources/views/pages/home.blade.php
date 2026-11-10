@@ -5,79 +5,10 @@
 
 @section('content')
 
-    {{-- HERO --}}
-    {{-- <section id="home" class="p-relative border-0 bg-light overflow-hidden nig-section pd-t-160 pd-b-100">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-6">
-                    <div class="gsap-text-wrapper overflow-hidden" data-gsap-text-anim-1>
-                        <span class="nig-badge-pill" data-appear-animation="fadeInUpShorter">{{ $page->eyebrow ?? 'Higienis · Terdokumentasi · Terukur' }}</span>
-                    </div>
-                    <div class="gsap-text-wrapper overflow-hidden" data-gsap-text-anim-1>
-                        <h1 class="font-unbounded mb-4" data-appear-animation="fadeInUpShorter" data-appear-animation-delay="100">
-                            {{ $page->heading ?? 'Teknologi modern untuk susu kambing berkualitas.' }}
-                        </h1>
-                    </div>
-                    <p class="text-2 opacity-75 mb-5" data-appear-animation="fadeInUpShorter" data-appear-animation-delay="200">
-                        {{ $page->body ?? 'NIG Dairy Manufacturing mengembangkan dan memproduksi produk berbasis susu kambing melalui proses yang terkendali, higienis, dan berorientasi pada konsistensi. Melalui NIG Milkworks, kami juga membantu brand owner membangun produk private label dari konsep hingga siap dipasarkan.' }}
-                    </p>
-                    <div class="d-flex flex-wrap gap-3" data-appear-animation="fadeInUpShorter" data-appear-animation-delay="300">
-                        <a href="{{ route('products') }}" class="btn btn-modern btn-dark rounded-pill px-4 py-3">{{ $page->cta_label ?? 'Lihat Kapabilitas Produk' }} →</a>
-                        <a href="{{ route('milkworks') }}" class="btn btn-modern btn-outline-dark rounded-pill px-4 py-3">Jelajahi Layanan Maklon</a>
-                    </div>
-
-                    <div class="row mt-5 pt-4">
-                        <div class="col-4" data-appear-animation="fadeInUpShorter" data-appear-animation-delay="350">
-                            <div class="fw-bold">Goat Milk Focus</div>
-                            <div class="opacity-60 text-2">Positioning produk utama</div>
-                        </div>
-                        <div class="col-4" data-appear-animation="fadeInUpShorter" data-appear-animation-delay="400">
-                            <div class="fw-bold">Smart Batch Control</div>
-                            <div class="opacity-60 text-2">Data proses & identitas batch</div>
-                        </div>
-                        <div class="col-4" data-appear-animation="fadeInUpShorter" data-appear-animation-delay="450">
-                            <div class="fw-bold">Private Label Ready</div>
-                            <div class="opacity-60 text-2">Dari formula hingga kemasan</div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-5 offset-lg-1 mt-5 mt-lg-0" data-appear-animation="fadeInRight" data-appear-animation-delay="200">
-                    <div class="nig-process-widget">
-                        <div class="widget-title">Live Process View</div>
-                        <div class="nig-process-row">
-                            <span>Batch status</span>
-                            <span class="nig-process-status">RUNNING</span>
-                        </div>
-                        <div class="nig-process-row">
-                            <span>Temperature</span>
-                            <span class="nig-process-status">CONTROLLED</span>
-                        </div>
-                        <div class="nig-process-row">
-                            <span>Hygiene check</span>
-                            <span class="nig-process-status">VERIFIED</span>
-                        </div>
-                        <div class="nig-process-row">
-                            <span>Traceability</span>
-                            <span class="nig-process-status">ACTIVE</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section> --}}
-
     <section id="home" class="p-relative border-0 bg-light overflow-hidden m-0">
-        <div class="custom-hero-bg">
-            <video
-                class="custom-hero-bg-video"
-                autoplay
-                muted
-                loop
-                playsinline>
-                <source src="{{ asset('assets/videos/milk-liquid.mp4') }}" type="video/mp4">
-            </video>
-            <div class=" custom-hero-bg-overlay"></div>
+        <div class="custom-hero-bg" data-milk-wave aria-hidden="true">
+            <canvas class="milk-wave-canvas"></canvas>
+            <div class="custom-hero-bg-overlay"></div>
         </div>
         <div class="container p-relative z-index-3 banner-style-one mt-4">
             <div class="row min-vh-100 align-items-center pd-t-100 pd-b-100">
@@ -132,14 +63,14 @@
         </div>
     </section>
 
-    <section class="parallax section section-text-light section-parallax section-center py-0 my-0" data-plugin-parallax data-plugin-options="{'speed': 1.5, 'scrollableParallax': true, 'scrollableParallaxMinWidth': 991, 'startOffset': 10, 'cssProperty': 'width', 'cssValueStart': 40, 'cssValueEnd': 100, 'cssValueUnit': 'vw'}" data-image-src="assets/images/backgrounds/bg-parallax-1.jpeg">
+    <section class="parallax section section-text-light section-parallax section-center py-0 my-0" data-plugin-parallax data-plugin-options="{'speed': 1.5, 'scrollableParallax': true, 'scrollableParallaxMinWidth': 991, 'startOffset': 10, 'cssProperty': 'width', 'cssValueStart': 40, 'cssValueEnd': 100, 'cssValueUnit': 'vw'}" data-image-src="{{ asset('assets/images/backgrounds/bg-parallax-1.jpeg') }}">
         <div class="d-flex justify-content-center">
             <div class="scrollable-parallax-wrapper">
                 <div class="container py-5 my-5">
                     <div class="row justify-content-center py-5 my-5">
-                        <div class="col-lg-12 py-5 my-5">
-                            <h1 class="mb-3 font-weight-bold custom-hero-font-2">Wujudkan Produk Susu Kambing Bersama Kami</h1>
-                            <h4 class="mb-0 font-weight-semi-bold custom-hero-font-5">Dari pengembangan formulasi hingga produksi skala komersial, NIG Dairy Manufacturing siap menjadi mitra manufaktur terpercaya untuk menghadirkan produk yang berkualitas dan siap bersaing di pasar.</h4>
+                        <div class="col-lg-12 py-5 my-5 text-center">
+                            <h1 class="mb-3 font-weight-bold custom-hero-font-2 text-center">Wujudkan Produk Susu Kambing Bersama Kami</h1>
+                            <h4 class="mb-0 font-weight-semi-bold custom-hero-font-5 text-center mx-auto">Dari pengembangan formulasi hingga produksi skala komersial, NIG Dairy Manufacturing siap menjadi mitra manufaktur terpercaya untuk menghadirkan produk yang berkualitas dan siap bersaing di pasar.</h4>
                         </div>
                     </div>
                 </div>
@@ -193,12 +124,12 @@
                                     <div class="dn-project-thumb overflow-hidden">
                                         @if($product->icon)
                                             <img
-                                                src="{{ asset('public/storage/'.$product->icon) }}"
+                                                src="{{ asset('public/storage/'.$product->icon) }}" loading="lazy" decoding="async"
                                                 class="w-100"
                                                 alt="{{ $product->title }}">
                                         @else
                                             <img
-                                                src="{{ $product->iconUrl() }}"
+                                                src="{{ $product->iconUrl() }}" loading="lazy" decoding="async"
                                                 class="w-100"
                                                 alt="{{ $product->title }}">
                                         @endif
@@ -438,22 +369,22 @@
         <div class="marquee custom-marquee-1 pt-4 d-flex" data-duration="40000" data-gap="10" data-duplicated="true" data-startVisible="true">
             <div class="d-flex align-items-center" data-clone-element="2">
                 <div class="px-5 py-1">
-                    <img src="assets/images/brands/logo-8.png" alt="logo-1" class="img-fluid" style="max-width: 90px;">
+                    <img src="{{ asset('assets/images/brands/logo-8.png') }}" loading="lazy" decoding="async" alt="logo-1" class="img-fluid" style="max-width: 90px;">
                 </div>
                 <div class="px-5 py-1">
-                    <img src="assets/images/brands/logo-9.png" alt="logo-2" class="img-fluid" style="max-width: 140px;">
+                    <img src="{{ asset('assets/images/brands/logo-9.png') }}" loading="lazy" decoding="async" alt="logo-2" class="img-fluid" style="max-width: 140px;">
                 </div>
                 <div class="px-5 py-1">
-                    <img src="assets/images/brands/logo-10.png" alt="logo-3" class="img-fluid" style="max-width: 140px;">
+                    <img src="{{ asset('assets/images/brands/logo-10.png') }}" loading="lazy" decoding="async" alt="logo-3" class="img-fluid" style="max-width: 140px;">
                 </div>
                 <div class="px-5 py-1">
-                    <img src="assets/images/brands/logo-11.png" alt="logo-4" class="img-fluid" style="max-width: 140px;">
+                    <img src="{{ asset('assets/images/brands/logo-11.png') }}" loading="lazy" decoding="async" alt="logo-4" class="img-fluid" style="max-width: 140px;">
                 </div>
                 <div class="px-5 py-1">
-                    <img src="assets/images/brands/logo-12.png" alt="logo-5" class="img-fluid" style="max-width: 100px;">
+                    <img src="{{ asset('assets/images/brands/logo-12.png') }}" loading="lazy" decoding="async" alt="logo-5" class="img-fluid" style="max-width: 100px;">
                 </div>
                 <div class="px-5 py-1">
-                    <img src="assets/images/brands/logo-13.png" alt="logo-6" class="img-fluid" style="max-width: 100px;">
+                    <img src="{{ asset('assets/images/brands/logo-13.png') }}" loading="lazy" decoding="async" alt="logo-6" class="img-fluid" style="max-width: 100px;">
                 </div>
             </div>
         </div>
@@ -499,7 +430,7 @@
                                     <div class="dn-blog-thumb">
                                         <a href="{{ route('blog.show', $post) }}">
                                             <img
-                                                src="{{ $post->coverImageUrl() }}"
+                                                src="{{ $post->coverImageUrl() }}" loading="lazy" decoding="async"
                                                 alt="{{ $post->title }}">
                                         </a>
                                     </div>
@@ -528,12 +459,15 @@
     </section>
     @endif
 
-    <section class="nig-section bg-color-dark text-color-light">
+    <section class="nig-section nig-cta-wave">
+        <div class="milk-wave-bg" data-milk-wave aria-hidden="true">
+            <canvas class="milk-wave-canvas"></canvas>
+        </div>
         <div class="container text-center" data-appear-animation="fadeInUpShorter">
             <span class="nig-badge-pill">Partnership</span>
-            <h2 class="font-unbounded mb-3 text-light">Bangun produk dairy Anda bersama NIG.</h2>
+            <h2 class="font-unbounded mb-3">Bangun produk dairy Anda bersama NIG.</h2>
             <p class="opacity-90 col-lg-8 mx-auto mb-4">Sampaikan jenis produk, target konsumen, ukuran kemasan, estimasi volume awal, kisaran harga jual, dan target peluncuran untuk memulai diskusi.</p>
-            <a href="{{ route('contact') }}" class="btn btn-modern btn-light rounded-pill px-4 py-3">Kirim Permintaan Konsultasi →</a>
+            <a href="{{ route('contact') }}" class="btn btn-modern btn-dark rounded-pill px-4 py-3">Kirim Permintaan Konsultasi →</a>
         </div>
     </section>
 

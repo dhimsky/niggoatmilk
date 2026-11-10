@@ -25,7 +25,7 @@
 
         <div class="appear-animation block-appear-animation" data-appear-animation="blockSlide blockSlideToLeft">
             <div class="block-appear-animation-wrapper">
-                <img src="{{ $post->coverImageUrl() }}" class="w-100 rounded-4" alt="{{ $post->title }}">
+                <img src="{{ $post->coverImageUrl() }}" loading="lazy" decoding="async" class="w-100 rounded-4" alt="{{ $post->title }}">
             </div>
         </div>
 
@@ -79,7 +79,7 @@
 
                                 <div class="dn-blog-thumb">
                                     <a href="{{ route('blog.show',$item) }}">
-                                        <img src="{{ $item->coverImageUrl() }}" alt="{{ $item->title }}">
+                                        <img src="{{ $item->coverImageUrl() }}" loading="lazy" decoding="async" alt="{{ $item->title }}">
                                     </a>
                                 </div>
 

@@ -5,13 +5,19 @@
                 <div class="footer-widgets-wrapper pd-b-60">
                     <div class="gsap-text-wrapper overflow-hidden" data-gsap-text-anim-1 data-plugin-options="{'duration': 2.0, 'toggleActions': 'play none none none'}">
                         <div class="footer-widgets contact text-color-light" data-appear-animation="fadeInUpShorter" data-appear-animation-delay="200">
-                            <h4 class="widget-title text-color-light font-unbounded">{{ $siteSettings['company_name'] ?? 'PT Nusatama Indolacto Gemilang' }}</h4>
+                            <h4 class="widget-title footer-logo-img text-color-light">
+                                <img src="{{ asset('assets/images/logo-footer.png') }}"
+                                    alt="{{ $siteSettings['company_name'] ?? 'PT Nusatama Indolacto Gemilang' }}"
+                                    class="footer-logo-image" height="48" loading="lazy" decoding="async"
+                                    onerror="this.closest('.footer-logo-img').classList.add('logo-missing')">
+                                <span class="footer-logo-text font-unbounded">{{ $siteSettings['company_name'] ?? 'PT Nusatama Indolacto Gemilang' }}</span>
+                            </h4>
                             <p class="address">{{ $siteSettings['brand_manufacturing'] ?? 'NIG Dairy Manufacturing' }} · {{ $siteSettings['brand_milkworks'] ?? 'NIG Milkworks' }}</p>
                             <div class="contacts">
                                 <ul class="custom-ul">
                                     <li><a class="email" href="mailto:{{ $siteSettings['email'] ?? 'partnership@nigdairy.co.id' }}">{{ $siteSettings['email'] ?? 'partnership@nigdairy.co.id' }}</a></li>
                                     <li><a class="mobile" href="https://wa.me/{{ preg_replace('/\D/', '', $siteSettings['whatsapp'] ?? '') }}">WhatsApp: {{ $siteSettings['whatsapp'] ?? '+62 812-0000-0000' }}</a></li>
-                                    <li><span class="d-block text-color-light opacity-75">{{ $siteSettings['address'] ?? 'Kawasan Industri, Jawa Barat, Indonesia' }}</span></li>
+                                    <li><span class="d-block text-color-light opacity-75">{{ $siteSettings['address'] ?? 'Jl. Kayen Raya, Tegalsari, Desa/Kelurahan Wedomartani, Kec. Ngemplak, Kab. Sleman, Provinsi Daerah Istimewa Yogyakarta, Kode Pos: 55584' }}</span></li>
                                 </ul>
                             </div>
                         </div>

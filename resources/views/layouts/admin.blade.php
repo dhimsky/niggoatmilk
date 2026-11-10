@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="{{ asset('assets/css/bootstrap.min.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/css/bootstrap-icons.min.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/css/nig-custom.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/nig-theme.css') }}">
 </head>
 <body class="nig-admin-body">
 

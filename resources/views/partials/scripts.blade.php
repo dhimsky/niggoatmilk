@@ -8,4 +8,8 @@
     <script src="{{ asset('assets/js/animations.js') }}"></script>
     <script src="{{ asset('assets/js/nig-site.js') }}"></script>
     <script src="{{ asset('assets/js/marketing-agency.js') }}"></script>
+    {{-- Vite: Three.js (lazy) untuk hero Milk Wave. Aman jika belum di-build. --}}
+    @if (file_exists(public_path('build/manifest.json')) || file_exists(public_path('hot')))
+        @vite(['resources/js/app.js'])
+    @endif
     @stack('scripts')

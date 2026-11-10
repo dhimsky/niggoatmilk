@@ -5,7 +5,7 @@
 
 @section('content')
 
-    <section class="page-header page-header-modern page-header-background bg-color-dark p-relative z-index-1 lazyload" style="background-image: url(assets/images/backgrounds/page-title-bg-1.png); background-size: cover; background-position: center;">
+    <section class="page-header page-header-modern page-header-background bg-color-dark p-relative z-index-1 lazyload" style="background-image: url({{ asset('assets/images/backgrounds/page-title-bg-1.png') }}); background-size: cover; background-position: center;">
         <span class="custom-circle custom-circle-1 bg-color-light custom-circle-blur appear-animation" data-appear-animation="fadeInLeftShorter" data-appear-animation-delay="400"></span>
         <span class="custom-circle custom-circle-2 bg-color-primary appear-animation" data-appear-animation="zoomIn" data-appear-animation-delay="500"></span>
         <span class="custom-circle custom-circle-3 bg-color-primary appear-animation" data-appear-animation="zoomIn" data-appear-animation-delay="600"></span>

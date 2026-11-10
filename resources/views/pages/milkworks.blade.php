@@ -4,6 +4,26 @@
 @section('meta_description', 'NIG Milkworks membantu brand owner membangun produk private label dairy dari konsep hingga siap dipasarkan.')
 
 @section('content')
+    <section class="p-relative border-0 bg-light overflow-hidden m-0 page-header page-header-modern page-header-background z-index-1 lazyload"">
+        <div class="custom-hero-bg" data-milk-wave aria-hidden="true">
+            <canvas class="milk-wave-canvas"></canvas>
+            <div class="custom-hero-bg-overlay"></div>
+        </div>
+        <span class="custom-circle custom-circle-1 bg-color-light custom-circle-blur appear-animation" data-appear-animation="fadeInLeftShorter" data-appear-animation-delay="400"></span>
+        <span class="custom-circle custom-circle-2 bg-color-primary appear-animation" data-appear-animation="zoomIn" data-appear-animation-delay="500"></span>
+        <span class="custom-circle custom-circle-3 bg-color-primary appear-animation" data-appear-animation="zoomIn" data-appear-animation-delay="600"></span>
+        <div class="container">
+            <div class="row mt-5">
+                <div class="col">
+                    <ul class="breadcrumb breadcrumb-light custom-title-with-icon-primary d-block">
+                        <li><a style="color: #1D185B !important" href="{{ route('home') }}">Home</a></li>
+                        <li class="active">Milkworks</li>
+                    </ul>
+                    <h1 class="custom-text-10 font-weight-bold">NIG Milkworks</h1>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <div class="gsap-section-scale custom-section-1">
         <div class="custom-section-1-box custom-border-radius-1 w-100 h-100 p-relative">

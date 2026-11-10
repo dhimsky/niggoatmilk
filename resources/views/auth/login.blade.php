@@ -7,21 +7,23 @@
     <link rel="shortcut icon" href="{{ asset('assets/images/favicon.ico') }}" type="image/x-icon">
     <link rel="stylesheet" href="{{ asset('assets/css/bootstrap.min.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/css/nig-custom.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/nig-theme.css') }}">
     <style>
         body {
             min-height: 100vh;
             display: flex;
             align-items: center;
             justify-content: center;
-            background: #14131a;
-            font-family: 'Poppins', Arial, sans-serif;
+            background: radial-gradient(60% 60% at 80% 0%, rgba(100,197,232,.35), transparent 60%), linear-gradient(160deg, #1D185B, #100c3f);
+            font-family: 'Inter', system-ui, sans-serif;
         }
         .login-card {
             width: 100%;
             max-width: 400px;
             background: #fff;
-            border-radius: 16px;
-            padding: 40px 36px;
+            border-radius: 28px;
+            padding: 44px 38px;
+            box-shadow: 0 40px 80px -30px rgba(0,0,0,.5);
         }
     </style>
 </head>

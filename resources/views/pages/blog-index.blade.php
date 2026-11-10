@@ -4,7 +4,11 @@
 @section('meta_description', 'Insight & edukasi dari NIG Dairy Manufacturing seputar susu kambing, teknologi produksi, dan private label.')
 
 @section('content')
-    <section class="page-header page-header-modern page-header-background bg-color-dark p-relative z-index-1 lazyload" style="background-image: url(assets/images/backgrounds/page-title-bg-1.png); background-size: cover; background-position: center;">
+    <section class="p-relative border-0 bg-light overflow-hidden m-0 page-header page-header-modern page-header-background z-index-1 lazyload"">
+        <div class="custom-hero-bg" data-milk-wave aria-hidden="true">
+            <canvas class="milk-wave-canvas"></canvas>
+            <div class="custom-hero-bg-overlay"></div>
+        </div>
         <span class="custom-circle custom-circle-1 bg-color-light custom-circle-blur appear-animation" data-appear-animation="fadeInLeftShorter" data-appear-animation-delay="400"></span>
         <span class="custom-circle custom-circle-2 bg-color-primary appear-animation" data-appear-animation="zoomIn" data-appear-animation-delay="500"></span>
         <span class="custom-circle custom-circle-3 bg-color-primary appear-animation" data-appear-animation="zoomIn" data-appear-animation-delay="600"></span>
@@ -12,7 +16,7 @@
             <div class="row mt-5">
                 <div class="col">
                     <ul class="breadcrumb breadcrumb-light custom-title-with-icon-primary d-block">
-                        <li><a href="{{ route('home') }}">Home</a></li>
+                        <li><a style="color: #1D185B !important" href="{{ route('home') }}">Home</a></li>
                         <li class="active">Insight</li>
                     </ul>
                     <h1 class="custom-text-10 font-weight-bold">Insight</h1>
@@ -62,7 +66,7 @@
                                 <div class="dn-blog-box">
                                     <div class="dn-blog-thumb">
                                         <a href="{{ route('blog.show', $post) }}">
-                                            <img src="{{ $post->coverImageUrl() }}" alt="{{ $post->title }}">
+                                            <img src="{{ $post->coverImageUrl() }}" loading="lazy" decoding="async" alt="{{ $post->title }}">
                                         </a>
                                     </div>
 

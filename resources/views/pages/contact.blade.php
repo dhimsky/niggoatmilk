@@ -5,7 +5,11 @@
 
 @section('content')
 
-    <section class="page-header page-header-modern page-header-background bg-color-dark p-relative z-index-1 lazyload" style="background-image: url(assets/images/backgrounds/page-title-bg-1.png); background-size: cover; background-position: center;">
+    <section class="p-relative border-0 bg-light overflow-hidden m-0 page-header page-header-modern page-header-background z-index-1 lazyload"">
+        <div class="custom-hero-bg" data-milk-wave aria-hidden="true">
+            <canvas class="milk-wave-canvas"></canvas>
+            <div class="custom-hero-bg-overlay"></div>
+        </div>
         <span class="custom-circle custom-circle-1 bg-color-light custom-circle-blur appear-animation" data-appear-animation="fadeInLeftShorter" data-appear-animation-delay="400"></span>
         <span class="custom-circle custom-circle-2 bg-color-primary appear-animation" data-appear-animation="zoomIn" data-appear-animation-delay="500"></span>
         <span class="custom-circle custom-circle-3 bg-color-primary appear-animation" data-appear-animation="zoomIn" data-appear-animation-delay="600"></span>
@@ -13,7 +17,7 @@
             <div class="row mt-5">
                 <div class="col">
                     <ul class="breadcrumb breadcrumb-light custom-title-with-icon-primary d-block">
-                        <li><a href="{{ route('home') }}">Home</a></li>
+                        <li><a style="color: #1D185B !important" href="{{ route('home') }}">Home</a></li>
                         <li class="active">Kontak</li>
                     </ul>
                     <h1 class="custom-text-10 font-weight-bold">Kontak Kami</h1>
@@ -31,16 +35,6 @@
                             <h3 class="text-color-dark font-weight-bold pb-2 mb-4">Mari Diskusikan Produk Dairy yang Ingin Anda Bangun.</h3>
                         </div>
                         <p class="text-4">Hubungi tim kami untuk konsultasi mengenai pengembangan produk, private label, maupun kebutuhan manufaktur susu kambing.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="container-fluid pd-t-60">
-            <div class="row">
-                <div class="appear-animation block-appear-animation" data-appear-animation="blockSlide blockSlideToLeft" data-appear-animation-delay="1">
-                    <div class="block-appear-animation-wrapper">
-                        <div class="parallax m-0" data-plugin-parallax data-plugin-options="{'speed':1.5,'parallaxHeight':'100%','parallaxScale':true,'parallaxScaleInvert':true}" data-image-src="assets/images/contact-banner.jpg" style="min-height:350px; "></div>
                     </div>
                 </div>
             </div>

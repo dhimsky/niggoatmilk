@@ -4,7 +4,11 @@
 @section('meta_description', 'Portofolio kapabilitas produk NIG Dairy Manufacturing berbasis susu kambing untuk berbagai segmen pasar.')
 
 @section('content')
-    <section class="page-header page-header-modern page-header-background bg-color-dark p-relative z-index-1 lazyload" style="background-image: url(assets/images/backgrounds/page-title-bg-1.png); background-size: cover; background-position: center;">
+    <section class="p-relative border-0 bg-light overflow-hidden m-0 page-header page-header-modern page-header-background z-index-1 lazyload"">
+        <div class="custom-hero-bg" data-milk-wave aria-hidden="true">
+            <canvas class="milk-wave-canvas"></canvas>
+            <div class="custom-hero-bg-overlay"></div>
+        </div>
         <span class="custom-circle custom-circle-1 bg-color-light custom-circle-blur appear-animation" data-appear-animation="fadeInLeftShorter" data-appear-animation-delay="400"></span>
         <span class="custom-circle custom-circle-2 bg-color-primary appear-animation" data-appear-animation="zoomIn" data-appear-animation-delay="500"></span>
         <span class="custom-circle custom-circle-3 bg-color-primary appear-animation" data-appear-animation="zoomIn" data-appear-animation-delay="600"></span>
@@ -12,7 +16,7 @@
             <div class="row mt-5">
                 <div class="col">
                     <ul class="breadcrumb breadcrumb-light custom-title-with-icon-primary d-block">
-                        <li><a href="{{ route('home') }}">Home</a></li>
+                        <li><a style="color: #1D185B !important" href="{{ route('home') }}">Home</a></li>
                         <li class="active">Produk</li>
                     </ul>
                     <h1 class="custom-text-10 font-weight-bold">Produk</h1>
@@ -67,12 +71,12 @@
                                     <div class="dn-project-thumb overflow-hidden">
                                         @if($product->icon)
                                             <img
-                                                src="{{ asset('public/storage/'.$product->icon) }}"
+                                                src="{{ asset('public/storage/'.$product->icon) }}" loading="lazy" decoding="async"
                                                 class="w-100"
                                                 alt="{{ $product->title }}">
                                         @else
                                             <img
-                                                src="{{ $product->iconUrl() }}"
+                                                src="{{ $product->iconUrl() }}" loading="lazy" decoding="async"
                                                 class="w-100"
                                                 alt="{{ $product->title }}">
                                         @endif
@@ -102,9 +106,12 @@
         </div>
     </section>
 
-    <section class="nig-section bg-color-dark text-color-light">
+    <section class="nig-section nig-cta-wave">
+        <div class="milk-wave-bg" data-milk-wave aria-hidden="true">
+            <canvas class="milk-wave-canvas"></canvas>
+        </div>
         <div class="container text-center" data-appear-animation="fadeInUpShorter">
-            <h2 class="font-unbounded mb-3 text-light">Ingin mengembangkan produk dengan merek Anda sendiri?</h2>
+            <h2 class="font-unbounded mb-3">Ingin mengembangkan produk dengan merek Anda sendiri?</h2>
             <a href="{{ route('milkworks') }}" class="btn btn-modern btn-light rounded-pill px-4 py-3">{{ $page->cta_label ?? 'Mulai Pengembangan Produk' }} →</a>
         </div>
     </section>
